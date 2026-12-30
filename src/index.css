@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-navy-deep: #030D2E;
+  --color-royal-blue: #0A4DA2;
+  --color-amber-accent: #FF9E00;
+  --color-amber-hover: #E68E00;
+  --color-charcoal: #0A0F1C;
+  --color-slate-copy: #CBD5E1;
+  --color-surface-light: #F8FAFC;
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    color: #0A0F1C;
+    background-color: #FFFFFF;
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: #FF9E00;
+    color: #0A0F1C;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: var(--font-heading);
+    letter-spacing: -0.025em;
+  }
+}
+
+.hero-gradient {
+  background: radial-gradient(circle at 80% 20%, rgba(10, 77, 162, 0.85) 0%, rgba(3, 13, 46, 1) 70%),
+    linear-gradient(135deg, #030D2E 0%, #0A4DA2 100%);
+}
+
+.band-gradient {
+  background: linear-gradient(135deg, #030D2E 0%, #062B66 52%, #0A4DA2 100%);
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes dropIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-16px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+.animate-drop-in {
+  animation: dropIn 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes dashFlow {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 14s linear infinite;
+}
+
+.animate-spin-reverse {
+  animation: spinSlow 10s linear infinite reverse;
+}
+
+.animate-dash-flow {
+  animation: dashFlow 1.6s linear infinite;
+}
+
+.animate-float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow {
+    animation: none;
+  }
+}
