@@ -152,7 +152,7 @@ export function GoogleDlcKeysPage() {
 
           {/* Right Live Animated 3D Google DLC Flow Diagram */}
           <div className="lg:col-span-6">
-            <div className="rounded-3xl bg-[#04103A] border border-[#3CCBFF]/30 overflow-hidden shadow-[0_36px_70px_-20px_rgba(0,4,30,0.85)]">
+            <div className="max-w-[520px] mx-auto rounded-3xl bg-[#04103A] border border-[#3CCBFF]/30 overflow-hidden shadow-[0_30px_60px_-20px_rgba(0,4,30,0.8)]">
               <div className="relative">
                 <GoogleDlcAutomationArt />
                 <span className="absolute top-4 left-4 z-20 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#0B57E3] text-white text-xs font-bold shadow-md">
@@ -235,8 +235,8 @@ export function GoogleDlcKeysPage() {
 
             {/* Dynamic Large Clear Visual Diagram */}
             <div className="lg:col-span-7">
-              <div className="rounded-3xl bg-[#04103A] p-3 sm:p-4 shadow-2xl border border-[#0A1F63] space-y-4">
-                <div className="relative overflow-hidden rounded-2xl">
+              <div className="max-w-[560px] mx-auto rounded-3xl bg-[#04103A] p-3 sm:p-4 shadow-2xl border border-[#0A1F63] space-y-3.5">
+                <div className="relative overflow-hidden rounded-2xl max-h-[300px]">
                   <CurrentVisual />
                   <span className="absolute top-4 left-4 z-10 px-3 py-1 rounded-full bg-gradient-to-b from-[#FFC04D] to-[#F98A1C] text-[#1C0D00] text-xs font-extrabold shadow-md">
                     Step {currentStep.num} • {currentStep.badge}

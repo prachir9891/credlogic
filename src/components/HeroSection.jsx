@@ -92,7 +92,7 @@ export function HeroSection() {
         <div className="lg:col-span-5 flex flex-col items-center gap-6">
           {/* Metallic Smartphone Mockup */}
           <div
-            className="relative w-full max-w-[285px] aspect-[1/2.02] rounded-[42px] p-[10px] shadow-[0_40px_70px_-20px_rgba(0,4,30,0.85)]"
+            className="relative w-full max-w-[260px] aspect-[1/2.02] rounded-[38px] p-[9px] shadow-[0_34px_60px_-20px_rgba(0,4,30,0.85)]"
             style={{
               background:
                 'linear-gradient(135deg, #F3F8FF, #7C93BE 18%, #1B2C57 34%, #C9DAF7 58%, #40588C 78%, #E8F1FF)',

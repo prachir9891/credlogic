@@ -2,7 +2,7 @@ import React from 'react';
 
 export function StandardAndroidAutomationArt() {
   return (
-    <div className="relative w-full aspect-[16/10] bg-gradient-to-br from-[#061B4E] via-[#0A4DA2] to-[#030D2E] overflow-hidden select-none">
+    <div className="relative w-full aspect-[16/9] max-h-[300px] bg-gradient-to-br from-[#061B4E] via-[#0A4DA2] to-[#030D2E] overflow-hidden select-none">
       {/* Subtle perspective grid */}
       <svg className="absolute inset-0 w-full h-full opacity-15 pointer-events-none" aria-hidden="true">
         <defs>
@@ -144,7 +144,7 @@ export function StandardAndroidAutomationArt() {
 
 export function GoogleDlcAutomationArt() {
   return (
-    <div className="relative w-full aspect-[16/10] bg-gradient-to-br from-[#020A24] via-[#061A4D] to-[#030D2E] overflow-hidden select-none">
+    <div className="relative w-full aspect-[16/9] max-h-[300px] bg-gradient-to-br from-[#020A24] via-[#061A4D] to-[#030D2E] overflow-hidden select-none">
       {/* Subtle perspective grid */}
       <svg className="absolute inset-0 w-full h-full opacity-15 pointer-events-none" aria-hidden="true">
         <defs>

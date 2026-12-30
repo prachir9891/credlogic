@@ -77,12 +77,12 @@ export function AboutSection() {
 
         {/* Right Retail Ecosystem Visual Card */}
         <div className="lg:col-span-6">
-          <div className="relative rounded-3xl overflow-hidden border border-white/15 bg-[#0A1F63] shadow-2xl">
+          <div className="relative max-w-[520px] mx-auto rounded-3xl overflow-hidden border border-white/15 bg-[#0A1F63] shadow-2xl">
             <img
               src="/images/about/about-retail-hub.jpg"
               alt="Phones, TVs and scooters financed safely with CredLogic retail hub"
               loading="lazy"
-              className="w-full aspect-[16/10] object-cover"
+              className="w-full aspect-[16/9] max-h-[300px] object-cover"
             />
             <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#04103A] via-[#04103A]/75 to-transparent p-5 sm:p-6 flex items-center justify-between gap-4">
               <div>

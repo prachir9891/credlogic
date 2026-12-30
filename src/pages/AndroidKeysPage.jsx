@@ -150,7 +150,7 @@ export function AndroidKeysPage() {
                     src={card.image}
                     alt={card.alt}
                     loading="lazy"
-                    className="w-full aspect-[16/10] object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                    className="w-full aspect-[16/9] max-h-[240px] object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                   />
                   <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#04103A]/90 backdrop-blur-xs border border-white/20 text-[11px] font-bold uppercase tracking-wider text-[#FFB02E]">
                     {card.tag}
@@ -331,17 +331,17 @@ export function AndroidKeysPage() {
             ))}
           </div>
 
-          <div className="rounded-3xl bg-[#04103A] text-white overflow-hidden shadow-2xl border border-[#0A1F63] grid md:grid-cols-12 items-center">
-            <div className="md:col-span-7 bg-[#04103A] overflow-hidden">
+          <div className="max-w-4xl mx-auto rounded-3xl bg-[#04103A] text-white overflow-hidden shadow-2xl border border-[#0A1F63] grid md:grid-cols-12 items-center">
+            <div className="md:col-span-6 bg-[#04103A] overflow-hidden">
               <img
                 src={oemDetail.image}
                 alt={oemDetail.alt}
                 loading="lazy"
-                className="w-full aspect-[16/10] object-cover transition-all duration-300"
+                className="w-full aspect-[16/10] max-h-[270px] object-cover transition-all duration-300"
               />
             </div>
 
-            <div className="md:col-span-5 p-6 sm:p-8 space-y-5">
+            <div className="md:col-span-6 p-6 sm:p-7 space-y-4">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-gradient-to-b from-[#FFC04D] to-[#F98A1C] text-[#1C0D00] text-xs font-bold">
                 <Cpu className="w-3.5 h-3.5" />
                 {oemDetail.badge}

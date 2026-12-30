@@ -62,7 +62,7 @@ export function AndroidTvShowcase({
         {/* Interactive Smart TV + Handheld Remote */}
         <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Widescreen Smart TV Mockup */}
-          <div className="lg:col-span-9 relative flex flex-col items-center">
+          <div className="lg:col-span-8 relative flex flex-col items-center">
             <div
               className="pointer-events-none absolute -inset-6 rounded-full blur-3xl transition-colors duration-500"
               style={{ background: glowColor }}
@@ -70,7 +70,7 @@ export function AndroidTvShowcase({
             />
 
             {/* Bezel */}
-            <div className="relative z-10 w-full aspect-[16/9] rounded-2xl p-2 sm:p-3 bg-gradient-to-b from-[#3C4A73] via-[#0A0F22] to-[#56658F] shadow-[0_32px_60px_-20px_rgba(0,2,18,0.85)]">
+            <div className="relative z-10 w-full max-w-[580px] aspect-[16/9] rounded-2xl p-2 sm:p-3 bg-gradient-to-b from-[#3C4A73] via-[#0A0F22] to-[#56658F] shadow-[0_28px_55px_-20px_rgba(0,2,18,0.85)]">
               {/* Screen */}
               <div
                 className="relative h-full w-full rounded-lg overflow-hidden flex flex-col items-center justify-center p-4 sm:p-8 transition-all duration-300"
@@ -166,7 +166,7 @@ export function AndroidTvShowcase({
           </div>
 
           {/* Interactive TV Remote Control */}
-          <div className="lg:col-span-3 flex justify-center">
+          <div className="lg:col-span-4 flex justify-center">
             <div className="w-full max-w-[230px] rounded-[30px] bg-gradient-to-b from-[#172864] to-[#0A1433] border border-[#82AAFF]/30 p-5 shadow-2xl space-y-4">
               <div className="flex items-center justify-between">
                 <span className="text-[11px] font-bold uppercase tracking-widest text-[#A9BCE8]">

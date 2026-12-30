@@ -59,12 +59,12 @@ export function WhiteLabelSection() {
 
           {/* 3D White-Label Product Visual */}
           <div className="lg:col-span-6">
-            <div className="rounded-3xl overflow-hidden border border-[#BFD0F2] shadow-[0_28px_50px_-24px_rgba(8,30,100,0.45)] bg-[#04103A]">
+            <div className="max-w-[520px] mx-auto rounded-3xl overflow-hidden border border-[#BFD0F2] shadow-[0_24px_45px_-20px_rgba(8,30,100,0.4)] bg-[#04103A]">
               <img
                 src="/images/blog/white-label-app.jpg"
                 alt="3D white-label EMI locker web dashboard and custom mobile app branding"
                 loading="lazy"
-                className="w-full aspect-[16/10] object-cover"
+                className="w-full aspect-[16/9] max-h-[300px] object-cover"
               />
             </div>
           </div>

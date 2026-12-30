@@ -317,8 +317,8 @@ export function BlogCoverArt({ artType, featured = false }) {
   const bg = BG_THEMES[artType] || BG_THEMES.podium;
   const alt = ALT_LABELS[artType] || 'CredLogic EMI Locker guide illustration';
   const containerHeight = featured
-    ? 'h-[240px] sm:h-[320px] lg:h-[380px] rounded-[22px]'
-    : 'aspect-[16/10] w-full rounded-2xl';
+    ? 'h-[210px] sm:h-[260px] lg:h-[290px] rounded-[20px]'
+    : 'aspect-[16/9] w-full rounded-2xl';
 
   return (
     <div

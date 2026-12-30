@@ -3,7 +3,7 @@ import React from 'react';
 export function DlcStepRegisterArt() {
   return (
     <div
-      className="relative w-full aspect-[16/10] overflow-hidden select-none"
+      className="relative w-full aspect-[16/9] overflow-hidden select-none"
       style={{ background: 'linear-gradient(135deg, #0D5BE8 0%, #04103A 100%)' }}
     >
       <svg viewBox="0 0 400 250" className="w-full h-full" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
@@ -50,7 +50,7 @@ export function DlcStepRegisterArt() {
 export function DlcStepAutoSetupArt() {
   return (
     <div
-      className="relative w-full aspect-[16/10] overflow-hidden select-none"
+      className="relative w-full aspect-[16/9] overflow-hidden select-none"
       style={{ background: 'linear-gradient(135deg, #38BDF8 0%, #0B57E3 100%)' }}
     >
       <svg viewBox="0 0 400 250" className="w-full h-full" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
@@ -96,7 +96,7 @@ export function DlcStepAutoSetupArt() {
 export function DlcStepMissLockArt() {
   return (
     <div
-      className="relative w-full aspect-[16/10] overflow-hidden select-none"
+      className="relative w-full aspect-[16/9] overflow-hidden select-none"
       style={{ background: 'linear-gradient(135deg, #FFC857 0%, #F5821F 100%)' }}
     >
       <svg viewBox="0 0 400 250" className="w-full h-full" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
@@ -140,7 +140,7 @@ export function DlcStepMissLockArt() {
 export function DlcStepReleaseArt() {
   return (
     <div
-      className="relative w-full aspect-[16/10] overflow-hidden select-none"
+      className="relative w-full aspect-[16/9] overflow-hidden select-none"
       style={{ background: 'linear-gradient(135deg, #10B981 0%, #047857 100%)' }}
     >
       <svg viewBox="0 0 400 250" className="w-full h-full" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
@@ -173,7 +173,7 @@ export function DlcStepReleaseArt() {
 export function DlcCloudBatchArt() {
   return (
     <div
-      className="relative w-full aspect-[16/10] overflow-hidden select-none"
+      className="relative w-full aspect-[16/9] overflow-hidden select-none"
       style={{ background: 'linear-gradient(135deg, #06B6D4 0%, #0A4DA2 100%)' }}
     >
       <svg viewBox="0 0 400 250" className="w-full h-full" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
@@ -207,7 +207,7 @@ export function DlcCloudBatchArt() {
 export function DlcSosClearArt() {
   return (
     <div
-      className="relative w-full aspect-[16/10] overflow-hidden select-none"
+      className="relative w-full aspect-[16/9] overflow-hidden select-none"
       style={{ background: 'linear-gradient(135deg, #0A256E 0%, #030D2E 100%)' }}
     >
       <svg viewBox="0 0 400 250" className="w-full h-full" preserveAspectRatio="xMidYMid meet" aria-hidden="true">

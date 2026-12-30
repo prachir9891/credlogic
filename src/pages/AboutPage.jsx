@@ -118,11 +118,11 @@ export function AboutPage() {
           </div>
 
           {/* Wide 3D Retail Hub Panorama (SmartKeyLocker .street counterpart) */}
-          <div className="mt-10 sm:mt-14 relative rounded-t-3xl overflow-hidden border-t border-x border-white/15 shadow-[0_-20px_60px_-20px_rgba(11,87,227,0.45)]">
+          <div className="mt-10 sm:mt-12 relative rounded-t-3xl overflow-hidden border-t border-x border-white/15 shadow-[0_-20px_60px_-20px_rgba(11,87,227,0.45)]">
             <img
               src="/images/about/about-retail-hub.jpg"
               alt="3D smartphone and electronics retail showroom secured by CredLogic EMI protection"
-              className="w-full h-[250px] sm:h-[380px] lg:h-[430px] object-cover object-center"
+              className="w-full h-[210px] sm:h-[290px] lg:h-[330px] object-cover object-center"
             />
             <div
               className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#04103A]/85 to-transparent"
@@ -140,12 +140,12 @@ export function AboutPage() {
               EMI brings more customers. It also brings risk.
             </h2>
 
-            <div className="rounded-3xl overflow-hidden bg-[#04103A] border border-[#C5D5F5] shadow-[0_28px_45px_-25px_rgba(8,30,100,0.45)]">
+            <div className="max-w-[500px] rounded-3xl overflow-hidden bg-[#04103A] border border-[#C5D5F5] shadow-[0_24px_40px_-22px_rgba(8,30,100,0.45)]">
               <img
                 src="/images/about/about-partners-3d.jpg"
                 alt="3D CredLogic distributor, mobile shopkeeper, and NBFC network connected with digital EMI keys"
                 loading="lazy"
-                className="w-full aspect-[16/10] object-cover"
+                className="w-full aspect-[16/9] max-h-[260px] object-cover"
               />
             </div>
           </div>
@@ -236,12 +236,12 @@ export function AboutPage() {
               </Link>
             </div>
 
-            <div className="rounded-3xl overflow-hidden border border-white/15 bg-[#0A1F63] shadow-2xl">
+            <div className="max-w-[500px] rounded-3xl overflow-hidden border border-white/15 bg-[#0A1F63] shadow-2xl">
               <img
                 src="/images/blog/white-label-app.jpg"
                 alt="Custom branded CredLogic white-label EMI locker application and distributor panel"
                 loading="lazy"
-                className="w-full aspect-[16/10] object-cover"
+                className="w-full aspect-[16/9] max-h-[250px] object-cover"
               />
             </div>
           </div>
@@ -301,7 +301,7 @@ export function AboutPage() {
                   src="/images/blog/counter-checklist.jpg"
                   alt="Retail counter EMI enrollment and verification checklist"
                   loading="lazy"
-                  className="w-full aspect-[16/9] object-cover"
+                  className="w-full aspect-[16/9] max-h-[220px] object-cover"
                 />
               </div>
 

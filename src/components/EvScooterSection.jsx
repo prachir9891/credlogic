@@ -53,7 +53,7 @@ export function EvScooterSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left Column: Headline, Description & Controls */}
-          <div className="lg:col-span-5 space-y-6">
+          <div className="lg:col-span-6 space-y-6">
             <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#04103A] text-[#FFB02E] text-xs font-bold uppercase tracking-wider shadow-xs">
               <Zap className="w-3.5 h-3.5" />
               EV Mobility Lock &amp; Telemetry
@@ -126,8 +126,8 @@ export function EvScooterSection() {
           </div>
 
           {/* Right Column: High-Craft 3D-Shaded EV Scooter Visual Stage */}
-          <div className="lg:col-span-7">
-            <div className="rounded-[28px] bg-[#04103A] text-white p-5 sm:p-6 shadow-[0_38px_75px_-22px_rgba(60,25,0,0.7)] border border-[#0A1F63] space-y-4 relative overflow-hidden">
+          <div className="lg:col-span-6">
+            <div className="rounded-[24px] max-w-[540px] mx-auto bg-[#04103A] text-white p-4 sm:p-5 shadow-[0_32px_60px_-22px_rgba(60,25,0,0.65)] border border-[#0A1F63] space-y-3.5 relative overflow-hidden">
               {/* Top Telemetry HUD Strip */}
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div className="flex items-center gap-2">
@@ -196,7 +196,7 @@ export function EvScooterSection() {
                 {/* High-Detail 3D-Shaded Electric Scooter SVG */}
                 <svg
                   viewBox="0 0 480 225"
-                  className="relative z-10 w-full h-auto max-h-[245px] mx-auto select-none"
+                  className="relative z-10 w-full h-auto max-h-[195px] mx-auto select-none"
                   role="img"
                   aria-label="Interactive 3D shaded electric scooter showing EMI paid riding mode vs overdue parked motor lock"
                 >

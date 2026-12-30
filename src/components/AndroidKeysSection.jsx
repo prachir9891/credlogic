@@ -192,7 +192,7 @@ export function AndroidKeysSection({ dark = false }) {
 
         {/* Right Column: Realistic Android Phone Mockup (.droid + .dscr) */}
         <div className="lg:col-span-5 flex justify-center">
-          <div className="relative w-full max-w-[304px] aspect-[1/2.06] rounded-[32px] p-[9px] bg-gradient-to-r from-[#43547F] via-[#0A1433] to-[#5A6C99] shadow-[0_44px_60px_-28px_rgba(8,30,100,0.6)]">
+          <div className="relative w-full max-w-[272px] aspect-[1/2.06] rounded-[32px] p-[9px] bg-gradient-to-r from-[#43547F] via-[#0A1433] to-[#5A6C99] shadow-[0_36px_55px_-24px_rgba(8,30,100,0.6)]">
             {/* Side power button */}
             <div
               className="absolute top-[25%] -right-[3px] w-[3px] h-[58px] bg-[#26355F] rounded-r-[3px]"

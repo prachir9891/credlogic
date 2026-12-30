@@ -86,7 +86,7 @@ export function IPhoneKeysPage() {
                     src={card.image}
                     alt={card.alt}
                     loading="lazy"
-                    className="w-full aspect-[16/10] object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                    className="w-full aspect-[16/9] max-h-[240px] object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                   />
                   <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#04103A]/90 border border-white/20 text-[11px] font-bold uppercase tracking-wider text-[#FFB02E]">
                     {card.tag}
