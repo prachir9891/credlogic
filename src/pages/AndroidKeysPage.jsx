@@ -126,7 +126,7 @@ export function AndroidKeysPage() {
 
       {/* 2. 4-Card 3D Visual Feature Gallery (SmartKeyLocker .dlc Sky Blue #DCEAFF + White .box Cards) */}
       <section className="py-16 sm:py-24 bg-[#DCEAFF] text-[#04103A] border-b border-[#B9CFF5]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-12">
             <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-[#EDF3FF] text-[#0B57E3] border border-[#B9CFF5]">
               Visual Capabilities
@@ -175,7 +175,7 @@ export function AndroidKeysPage() {
         className="py-14 sm:py-20 text-white"
         style={{ background: 'linear-gradient(160deg, #0D5BE8, #0A3FBC 60%, #0A2F98)' }}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <div className="rounded-3xl bg-[#04103A]/45 backdrop-blur-xs border border-white/20 p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-center shadow-2xl">
             <div className="lg:col-span-6 space-y-4">
               <span className="text-xs font-bold uppercase tracking-widest text-[#FFB02E]">
@@ -236,7 +236,7 @@ export function AndroidKeysPage() {
 
       {/* 4. Visual Key Architecture Comparison (SmartKeyLocker Deep Navy #04103A Band) */}
       <section id="android-architecture" className="py-16 sm:py-20 bg-[#04103A] text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <div className="max-w-xl mb-10">
             <span className="text-xs font-bold uppercase tracking-widest text-[#FFB02E]">
               Key Architecture
@@ -304,7 +304,7 @@ export function AndroidKeysPage() {
 
       {/* 5. Visual OEM Brand Compatibility Showcase (SmartKeyLocker .svc Ice Blue #EDF3FF Band) */}
       <section className="py-16 sm:py-20 bg-[#EDF3FF] text-[#04103A] border-b border-[#C5D5F5]">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-8">
             <span className="text-xs font-bold uppercase tracking-widest text-[#0B57E3]">
               OEM Readiness
@@ -378,7 +378,7 @@ export function AndroidKeysPage() {
 
       {/* 8. Deep Navy Animated Padlock FAQs (Exact SmartKeyLocker .faq #04103A) */}
       <section className="py-16 sm:py-20 bg-[#04103A] text-white border-b border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+        <div className="w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
           <div className="lg:col-span-5 lg:sticky lg:top-24">
             <h2 className="font-heading font-extrabold text-3xl sm:text-5xl text-white leading-tight">
               Questions about CredLogic Android Keys
@@ -395,7 +395,7 @@ export function AndroidKeysPage() {
         className="text-white py-16 sm:py-20 relative overflow-hidden"
         style={{ background: 'linear-gradient(160deg, #0D5BE8, #0A3FBC 55%, #04103A)' }}
       >
-        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+        <div className="relative z-10 w-full px-4 sm:px-6 lg:px-8 text-center space-y-6">
           <h2 className="font-heading font-extrabold text-3xl sm:text-5xl text-white leading-tight">
             See CredLogic Android Keys in action, live.
           </h2>

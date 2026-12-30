@@ -47,7 +47,7 @@ export function HeroSection() {
         />
       </svg>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 grid lg:grid-cols-12 gap-12 items-center">
+      <div className="relative z-10 w-full px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 grid lg:grid-cols-12 gap-12 items-center">
         {/* Left Copy Column */}
         <div className="lg:col-span-7 space-y-6">
           <div className="inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/15 px-3.5 py-1.5 text-xs font-bold text-[#E9F1FF]">

@@ -97,7 +97,7 @@ export function AndroidKeysSection({ dark = false }) {
           />
         </>
       )}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+      <div className="relative z-10 w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
         {/* Left Column: Title + 2-Column Action Radio List + Keyhole CTA */}
         <div className="lg:col-span-7 space-y-8">
           <div className="space-y-4">

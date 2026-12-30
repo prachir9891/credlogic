@@ -218,7 +218,7 @@ export function AndroidEmiAppPage() {
     <>
       {/* 1. Sky-Blue Hero + White Interactive Panel & Phone (.dh + .live) */}
       <section className="bg-gradient-to-b from-[#5DD3FF] via-[#8BE0FF] to-[#C4EFFF] text-[#04103A] py-14 sm:py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           {/* Top Title Row */}
           <div className="grid lg:grid-cols-12 gap-8 lg:gap-16 items-end">
             <div className="lg:col-span-7">
@@ -387,7 +387,7 @@ export function AndroidEmiAppPage() {
 
       {/* 2. Deep Navy Connected Chain (.chain) */}
       <section className="bg-[#04103A] text-white py-16 sm:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
             <h2 className="font-heading font-extrabold text-3xl sm:text-5xl text-white leading-tight">
               One app for each person in your business
@@ -434,7 +434,7 @@ export function AndroidEmiAppPage() {
 
       {/* 3. White Features Grid with 3D Visuals (.fx) */}
       <section className="bg-white py-16 sm:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <h2 className="font-heading font-extrabold text-3xl sm:text-5xl text-[#04103A] mb-10">
             Features you can add
           </h2>
@@ -474,7 +474,7 @@ export function AndroidEmiAppPage() {
 
       {/* 4. Warm Amber Rising Step-Bars for RBI Rules (.rb) */}
       <section className="bg-gradient-to-b from-[#FFC04D] to-[#FFA62B] text-[#04103A] py-16 sm:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-6 items-end">
             <div className="lg:col-span-6">
               <h2 className="font-heading font-extrabold text-3xl sm:text-5xl text-[#04103A] leading-tight">
@@ -516,7 +516,7 @@ export function AndroidEmiAppPage() {
 
       {/* 5. White 2-Column "How we build your app" with 3D Android Two-Phones Image (.bd.two) */}
       <section className="bg-white text-[#04103A] py-16 sm:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div className="w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           <div className="lg:col-span-6 space-y-6">
             <h2 className="font-heading font-extrabold text-3xl sm:text-5xl text-[#04103A]">
               How we build your app
@@ -555,7 +555,7 @@ export function AndroidEmiAppPage() {
 
       {/* 6. Deep Navy Sticky 2-Column FAQ (.faq) */}
       <section className="bg-[#04103A] text-white py-16 sm:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+        <div className="w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
           <div className="lg:col-span-5 lg:sticky lg:top-24 space-y-5">
             <h2 className="font-heading font-extrabold text-3xl sm:text-5xl text-white leading-tight">
               Questions about your Android app
@@ -597,7 +597,7 @@ export function AndroidEmiAppPage() {
 
       {/* 7. WhatsApp Quote Builder (.pg.ct) */}
       <section className="bg-[#EDF3FF] py-16 sm:py-20">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <WhatsAppQuoteForm defaultMessage="Hi, I want an Android EMI locker app." />
         </div>
       </section>

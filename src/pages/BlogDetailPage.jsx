@@ -16,7 +16,7 @@ export function BlogDetailPage() {
   return (
     <>
       <section className="hero-gradient text-white py-12 sm:py-16 relative overflow-hidden">
-        <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+        <div className="relative z-10 w-full px-4 sm:px-6 lg:px-8 space-y-6">
           <Link
             to="/blog"
             className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#FF9E00] hover:underline"
@@ -45,7 +45,7 @@ export function BlogDetailPage() {
       </section>
 
       <section className="bg-[#F8FAFC] py-12 sm:py-16">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div className="w-full px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="rounded-3xl bg-white border border-slate-200 p-4 sm:p-6 shadow-md">
             <BlogCoverArt
               artType={post.artType}

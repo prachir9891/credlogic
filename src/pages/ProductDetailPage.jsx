@@ -45,7 +45,7 @@ export function ProductDetailPage() {
   return (
     <>
       <section className="hero-gradient text-white py-14 sm:py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <Link
             to={`/#${product.id}`}
             className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#FF9E00] hover:underline mb-6"
@@ -84,7 +84,7 @@ export function ProductDetailPage() {
       </section>
 
       <section className="py-16 sm:py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10">
+        <div className="w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10">
           <div className="lg:col-span-7 space-y-4">
             <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-[#0A0F1C]">
               Key Capabilities

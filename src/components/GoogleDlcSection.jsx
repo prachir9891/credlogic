@@ -33,7 +33,7 @@ export function GoogleDlcSection() {
     >
       <div
         id="how-it-works"
-        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 scroll-mt-20"
+        className="w-full px-4 sm:px-6 lg:px-8 space-y-12 scroll-mt-20"
       >
         {/* Header Split */}
         <div className="grid lg:grid-cols-12 gap-8 items-end">

@@ -39,7 +39,7 @@ export function AndroidTvShowcase({
       className={`${bgClassName} text-white py-14 sm:py-20 relative overflow-hidden`}
       style={bgStyle}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <div className="w-full px-4 sm:px-6 lg:px-8 space-y-12">
         {/* Header Row */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <div className="space-y-3">

@@ -13,7 +13,7 @@ export function WhiteLabelSection() {
       aria-labelledby="svc-h"
       className="py-16 sm:py-24 bg-[#EDF3FF] text-[#04103A] border-b border-[#C5D5F5] scroll-mt-16"
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <div className="w-full px-4 sm:px-6 lg:px-8 space-y-12">
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           {/* Short Copy + Direct Actions */}
           <div className="lg:col-span-6 space-y-5">

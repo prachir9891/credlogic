@@ -63,7 +63,7 @@ export function ServiceCatalogDetailPage({ forcedSlug }) {
           />
         </svg>
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-center">
+        <div className="relative z-10 w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-6 space-y-5">
             <span className="inline-flex px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-white/10 text-[#FF9E00] border border-white/15">
               {service.badge}
@@ -107,7 +107,7 @@ export function ServiceCatalogDetailPage({ forcedSlug }) {
       {/* Apps Grid (EMI Locker App Development hub) */}
       {service.appsGrid && (
         <section className="py-16 sm:py-20 bg-white">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="w-full px-4 sm:px-6 lg:px-8">
             <div className="max-w-2xl mb-10">
               <h2 className="font-heading font-extrabold text-3xl sm:text-4xl text-[#0A0F1C]">
                 Choose the app your business needs
@@ -159,7 +159,7 @@ export function ServiceCatalogDetailPage({ forcedSlug }) {
       {/* What you get / Panel hierarchy */}
       {service.includedItems && (
         <section className="py-16 sm:py-20 bg-[#F8FAFC] border-y border-slate-200/80">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="w-full px-4 sm:px-6 lg:px-8">
             <h2 className="font-heading font-extrabold text-3xl text-[#0A0F1C] mb-8">
               What you get with your app
             </h2>
@@ -178,7 +178,7 @@ export function ServiceCatalogDetailPage({ forcedSlug }) {
 
       {service.panelHierarchy && (
         <section className="py-16 sm:py-20 bg-white">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="w-full px-4 sm:px-6 lg:px-8">
             <div className="max-w-2xl mb-10">
               <h2 className="font-heading font-extrabold text-3xl text-[#0A0F1C]">
                 One app for each person in your business
@@ -205,7 +205,7 @@ export function ServiceCatalogDetailPage({ forcedSlug }) {
       {/* iPhone Enrollment Comparison */}
       {service.enrollmentComparison && (
         <section className="py-16 sm:py-20 bg-white">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="w-full px-4 sm:px-6 lg:px-8">
             <div className="max-w-2xl mb-10">
               <h2 className="font-heading font-extrabold text-3xl text-[#0A0F1C]">
                 First, enroll the iPhone
@@ -234,7 +234,7 @@ export function ServiceCatalogDetailPage({ forcedSlug }) {
       {/* TV Use Cases & Compatibility */}
       {service.useCases && (
         <section className="py-16 sm:py-20 bg-white">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+          <div className="w-full px-4 sm:px-6 lg:px-8 space-y-12">
             <div>
               <h2 className="font-heading font-extrabold text-3xl text-[#0A0F1C] mb-8">
                 Who can use TV EMI Locker
@@ -282,7 +282,7 @@ export function ServiceCatalogDetailPage({ forcedSlug }) {
       {/* EV Safety Pillars & Hardware Flow */}
       {service.safetyPillars && (
         <section className="py-16 sm:py-20 bg-white">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+          <div className="w-full px-4 sm:px-6 lg:px-8 space-y-12">
             <div>
               <h2 className="font-heading font-extrabold text-3xl text-[#0A0F1C] mb-3">
                 A lock must never stop a moving scooter
@@ -324,7 +324,7 @@ export function ServiceCatalogDetailPage({ forcedSlug }) {
       {/* Feature Matrix */}
       {service.featureGroups && (
         <section className="py-16 sm:py-20 bg-[#F8FAFC] border-y border-slate-200/80">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="w-full px-4 sm:px-6 lg:px-8">
             <h2 className="font-heading font-extrabold text-3xl text-[#0A0F1C] mb-8">
               Features you can add
             </h2>
@@ -352,7 +352,7 @@ export function ServiceCatalogDetailPage({ forcedSlug }) {
       {/* Device Compatibility Matrix (Main EMI Locker App Development page) */}
       {service.deviceMatrix && (
         <section className="py-16 sm:py-20 bg-white">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="w-full px-4 sm:px-6 lg:px-8">
             <h2 className="font-heading font-extrabold text-3xl text-[#0A0F1C] mb-8">
               What each device needs
             </h2>
@@ -375,7 +375,7 @@ export function ServiceCatalogDetailPage({ forcedSlug }) {
       {/* RBI 2027 Phased Limits */}
       {service.rbiTimeline && (
         <section className="py-16 sm:py-20 bg-white">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="w-full px-4 sm:px-6 lg:px-8">
             <div className="max-w-2xl mb-8">
               <h2 className="font-heading font-extrabold text-3xl text-[#0A0F1C]">
                 Lock step by step, not all at once
@@ -403,7 +403,7 @@ export function ServiceCatalogDetailPage({ forcedSlug }) {
 
       {/* How We Build Steps */}
       <section className="py-16 sm:py-20 band-gradient text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <h2 className="font-heading font-extrabold text-3xl text-white mb-10">
             How we build your app
           </h2>
@@ -423,7 +423,7 @@ export function ServiceCatalogDetailPage({ forcedSlug }) {
 
       {/* Deep Navy Animated Padlock FAQs */}
       <section className="bg-[#04103A] text-white py-16 sm:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+        <div className="w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
           <div className="lg:col-span-5 lg:sticky lg:top-24 space-y-5">
             <h2 className="font-heading font-extrabold text-3xl sm:text-5xl text-white leading-tight">
               Frequently Asked Questions
@@ -456,7 +456,7 @@ export function ServiceCatalogDetailPage({ forcedSlug }) {
 
       {/* WhatsApp Quote Builder */}
       <section className="py-16 sm:py-20 bg-[#EDF3FF]">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div className="w-full px-4 sm:px-6 lg:px-8 space-y-10">
           <WhatsAppQuoteForm defaultMessage={service.whatsappSeed} />
 
           <div className="pt-2">

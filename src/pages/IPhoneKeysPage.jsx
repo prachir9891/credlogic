@@ -65,7 +65,7 @@ export function IPhoneKeysPage() {
 
       {/* 2. Visual Capabilities Grid (SmartKeyLocker #EDF3FF Ice Blue Band) */}
       <section className="py-16 sm:py-20 bg-[#EDF3FF] text-[#04103A] border-b border-[#C5D5F5]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <div className="max-w-xl mb-10">
             <span className="inline-flex px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-[#DCEAFF] text-[#0B57E3]">
               Visual Capabilities
@@ -106,7 +106,7 @@ export function IPhoneKeysPage() {
 
       {/* 3. Two Ways to Enroll an iPhone (SmartKeyLocker #DCEAFF Sky Blue Band) */}
       <section className="py-16 sm:py-20 bg-[#DCEAFF] text-[#04103A] border-b border-[#B9CFF5]">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <div className="max-w-xl mb-10">
             <span className="text-xs font-bold uppercase tracking-widest text-[#0B57E3]">
               Supervision Setup
@@ -146,7 +146,7 @@ export function IPhoneKeysPage() {
 
       {/* 4. Deep Navy Animated Padlock FAQs */}
       <section className="py-16 sm:py-20 bg-[#04103A] text-white border-b border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+        <div className="w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
           <div className="lg:col-span-5 lg:sticky lg:top-24">
             <h2 className="font-heading font-extrabold text-3xl sm:text-5xl text-white leading-tight">
               iPhone Keys FAQs
@@ -163,7 +163,7 @@ export function IPhoneKeysPage() {
         className="text-white py-16 sm:py-20"
         style={{ background: 'linear-gradient(160deg, #0D5BE8, #0A3FBC 55%, #04103A)' }}
       >
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
+        <div className="w-full px-4 sm:px-6 lg:px-8 text-center space-y-5">
           <h2 className="font-heading font-extrabold text-3xl sm:text-5xl text-white leading-tight">
             Ready to finance iPhones safely?
           </h2>

@@ -30,7 +30,7 @@ const VISUAL_STEPS = [
 export function HowItWorksSection() {
   return (
     <section id="how-it-works" className="py-14 sm:py-20 band-gradient text-white relative overflow-hidden">
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 w-full px-4 sm:px-6 lg:px-8">
         <div className="max-w-xl mb-10">
           <span className="inline-flex px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-white/10 text-[#FF9E00] border border-white/15">
             4-Step Process

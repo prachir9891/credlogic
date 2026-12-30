@@ -85,7 +85,7 @@ export function AboutPage() {
         className="text-white pt-14 sm:pt-20 overflow-hidden"
         style={{ background: 'linear-gradient(#04103A, #0A1F63)' }}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-8 lg:gap-16 items-end">
             <div className="lg:col-span-7 space-y-4">
               <span className="inline-flex px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-white/10 text-[#FFB02E] border border-white/15">
@@ -134,7 +134,7 @@ export function AboutPage() {
 
       {/* 2. Why Section (.why -> #EDF3FF) */}
       <section className="bg-[#EDF3FF] text-[#04103A] py-16 sm:py-24 border-b border-[#C5D5F5]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+        <div className="w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
           <div className="lg:col-span-6 space-y-6">
             <h2 className="font-heading font-extrabold text-3xl sm:text-5xl lg:text-[54px] text-[#04103A] leading-[1.03] tracking-tight">
               EMI brings more customers. It also brings risk.
@@ -169,7 +169,7 @@ export function AboutPage() {
         className="text-white py-16 sm:py-24"
         style={{ background: 'linear-gradient(160deg, #0D5BE8, #0A3FBC 60%, #0A2F98)' }}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-8 items-end mb-10 sm:mb-14">
             <div className="lg:col-span-7">
               <h2 className="font-heading font-extrabold text-3xl sm:text-5xl lg:text-[56px] text-white leading-[1.03] tracking-tight">
@@ -211,7 +211,7 @@ export function AboutPage() {
 
       {/* 4. What We Make (.make -> #04103A) */}
       <section className="bg-[#04103A] text-white py-16 sm:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+        <div className="w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
           <div className="lg:col-span-6 space-y-6">
             <h2 className="font-heading font-extrabold text-3xl sm:text-5xl lg:text-[56px] text-white leading-[1.03] tracking-tight">
               What we make
@@ -277,7 +277,7 @@ export function AboutPage() {
 
       {/* 5. Who We Work With + Talk To Us Box (.who -> #EDF3FF + white .box) */}
       <section className="bg-[#EDF3FF] text-[#04103A] py-16 sm:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+        <div className="w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
           <div className="lg:col-span-6">
             <h2 className="font-heading font-extrabold text-3xl sm:text-5xl lg:text-[54px] text-[#04103A] leading-[1.03] tracking-tight">
               Who we work with

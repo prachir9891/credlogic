@@ -156,7 +156,7 @@ export function ServicesPage() {
           />
         </svg>
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-center">
+        <div className="relative z-10 w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-6 space-y-5">
             <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-white/10 text-[#FF9E00] border border-white/15">
               <Sparkles className="w-3.5 h-3.5" />
@@ -285,7 +285,7 @@ export function ServicesPage() {
 
       {/* 5 App Development Services Grid */}
       <section className="py-16 sm:py-20 bg-[#F8FAFC] border-b border-slate-200/80">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-10">
             <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-[#FF9E00]/15 text-[#9A5B00]">
               Custom App Development
@@ -328,7 +328,7 @@ export function ServicesPage() {
 
       {/* 4 Core Services Grid */}
       <section className="py-16 sm:py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-12">
             <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-[#0A4DA2]/10 text-[#0A4DA2]">
               Service Catalog
@@ -402,7 +402,7 @@ export function ServicesPage() {
 
       {/* Interactive Role Solutions (Distributors / Retailers / NBFCs) */}
       <section className="py-16 sm:py-24 bg-[#F8FAFC] border-y border-slate-200/80">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
             <div className="max-w-2xl">
               <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-[#FF9E00]/15 text-[#9A5B00]">
@@ -504,7 +504,7 @@ export function ServicesPage() {
 
       {/* 4-Step Delivery & Deployment Process */}
       <section className="py-16 sm:py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-10">
             <span className="text-xs font-bold uppercase tracking-widest text-[#0A4DA2]">
               Deployment Process

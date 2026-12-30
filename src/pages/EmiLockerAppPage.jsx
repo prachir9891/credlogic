@@ -229,7 +229,7 @@ export function EmiLockerAppPage() {
           />
         </svg>
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div className="relative z-10 w-full px-4 sm:px-6 lg:px-8 space-y-10">
           {/* Top Title Row */}
           <div className="grid lg:grid-cols-12 gap-8 items-end">
             <div className="lg:col-span-6">
@@ -331,7 +331,7 @@ export function EmiLockerAppPage() {
 
       {/* 2. Choose the app your business needs */}
       <section className="py-16 sm:py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-10">
             <h2 className="font-heading font-extrabold text-3xl sm:text-4xl text-[#0A0F1C]">
               Choose the app your business needs
@@ -389,7 +389,7 @@ export function EmiLockerAppPage() {
 
       {/* 3. What you get with your app */}
       <section className="py-16 sm:py-20 bg-[#F8FAFC] border-y border-slate-200/80">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div className="w-full px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-5 space-y-4">
               <h2 className="font-heading font-extrabold text-3xl sm:text-4xl text-[#0A0F1C]">
@@ -430,7 +430,7 @@ export function EmiLockerAppPage() {
 
       {/* 4. What each device needs (Structured Table) */}
       <section className="py-16 sm:py-20 bg-white">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <h2 className="font-heading font-extrabold text-3xl text-[#0A0F1C] mb-8">
             What each device needs
           </h2>
@@ -462,7 +462,7 @@ export function EmiLockerAppPage() {
 
       {/* 5. How we build your app (2-Column Split with 3D Two Phones Lock Shield Image) */}
       <section className="py-16 sm:py-24 band-gradient text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div className="w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div className="lg:col-span-6 space-y-6">
             <h2 className="font-heading font-extrabold text-3xl sm:text-4xl text-white">
               How we build your app
@@ -502,7 +502,7 @@ export function EmiLockerAppPage() {
 
       {/* 6. Deep Navy Sticky 2-Column FAQ + WhatsApp Quote Form */}
       <section className="bg-[#04103A] text-white py-16 sm:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+        <div className="w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
           <div className="lg:col-span-5 lg:sticky lg:top-24 space-y-5">
             <h2 className="font-heading font-extrabold text-3xl sm:text-5xl text-white leading-tight">
               Questions about EMI locker apps
@@ -534,7 +534,7 @@ export function EmiLockerAppPage() {
       </section>
 
       <section className="py-16 sm:py-20 bg-[#EDF3FF]">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <WhatsAppQuoteForm defaultMessage="Hi, I want an EMI locker app." />
         </div>
       </section>

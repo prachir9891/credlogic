@@ -84,7 +84,7 @@ export function BlogPage() {
           />
         </svg>
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="relative z-10 w-full px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end">
             <div className="lg:col-span-7 space-y-4">
               <span className="inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/15 px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-[#FF9E00]">
@@ -133,7 +133,7 @@ export function BlogPage() {
 
       {/* Main Content Canvas */}
       <section className="bg-[#F8FAFC] pb-16 sm:pb-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           {/* Elevated Filter Dock overlapping hero */}
           <div className="-mt-8 relative z-20 rounded-2xl bg-white border border-slate-200 shadow-lg p-4 sm:p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
             <fieldset className="flex-1">
@@ -361,7 +361,7 @@ export function BlogPage() {
 
       {/* Redesigned "Have a question?" Band */}
       <section className="bg-white py-14 sm:py-16 border-t border-slate-200/80">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-8">
           <div className="rounded-3xl bg-[#F8FAFC] border border-slate-200 p-7 sm:p-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div className="space-y-2 max-w-xl">
               <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#0A4DA2]">

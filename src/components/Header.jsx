@@ -136,7 +136,7 @@ export function Header() {
       >
         <div className="relative h-[76px] sm:h-[84px] flex items-stretch justify-between">
           {/* Left: White Curved Plate + Dual Orange/Blue Swoosh Edge (SmartKeyLocker style) */}
-          <div className="relative flex items-center bg-white pl-4 sm:pl-6 lg:pl-[max(2rem,calc((100vw-80rem)/2+2rem))] pr-3 sm:pr-4 shrink-0">
+          <div className="relative flex items-center bg-white pl-4 sm:pl-6 lg:pl-8 pr-3 sm:pr-4 shrink-0">
             <Link
               to="/"
               aria-label="CredLogic Home"
@@ -171,7 +171,7 @@ export function Header() {
           </div>
 
           {/* Right-aligned Desktop Links + Contact Us Button */}
-          <div className="relative z-10 flex items-center justify-end gap-4 sm:gap-6 pr-4 sm:pr-6 lg:pr-[max(2rem,calc((100vw-80rem)/2+2rem))] pl-12 sm:pl-20">
+          <div className="relative z-10 flex items-center justify-end gap-4 sm:gap-6 pr-4 sm:pr-6 lg:pr-8 pl-12 sm:pl-20">
             <div className="hidden lg:flex items-center gap-6">
               <nav className="flex items-center gap-1" aria-label="Primary Navigation">
                 <button
@@ -290,7 +290,7 @@ export function Header() {
         {/* Full-Width Dark Horizontal Mega-Menu Bar (Products / Service) */}
         {openMega && (
           <div className="hidden lg:block absolute left-0 right-0 top-full bg-[#04103A] border-t border-b border-white/15 shadow-2xl z-40">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <div className="w-full px-4 sm:px-6 lg:px-8 py-6">
               {openMega === 'products' && (
                 <div className="grid grid-cols-5 gap-4">
                   {MEGA_PRODUCTS.map((item) => {

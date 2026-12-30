@@ -19,7 +19,7 @@ export function Footer() {
       {/* Compact Medium-Height Split Footer Row */}
       <div className="flex flex-col lg:flex-row items-stretch">
         {/* Left White Curved Brand Panel */}
-        <div className="relative bg-white lg:w-[31%] px-6 sm:px-8 lg:pl-[max(2rem,calc((100vw-80rem)/2+2rem))] lg:pr-4 py-8 lg:py-10 flex flex-col items-center justify-center text-center shrink-0">
+        <div className="relative bg-white lg:w-[31%] px-6 sm:px-8 lg:pl-8 lg:pr-4 py-8 lg:py-10 flex flex-col items-center justify-center text-center shrink-0">
           <Link
             to="/"
             className="inline-flex flex-col items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0B57E3] rounded-2xl p-1.5 transition-transform hover:scale-[1.02]"
@@ -58,7 +58,7 @@ export function Footer() {
         </div>
 
         {/* Right Deep-Navy Panel: CTA Headline + 3 Balanced Columns */}
-        <div className="flex-1 px-6 sm:px-8 lg:pl-28 xl:pl-36 lg:pr-[max(2rem,calc((100vw-80rem)/2+2rem))] py-8 lg:py-10 space-y-6">
+        <div className="flex-1 px-6 sm:px-8 lg:pl-28 xl:pl-36 lg:pr-8 py-8 lg:py-10 space-y-6">
           {/* Top Hook + Keyhole Contact CTA */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-white/15">
             <h2 className="font-heading font-extrabold text-xl sm:text-3xl text-white tracking-tight">
@@ -202,7 +202,7 @@ export function Footer() {
 
       {/* Bottom Legal Bar */}
       <div className="bg-[#04103A] border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#A9BCE8]">
+        <div className="w-full px-4 sm:px-6 lg:px-8 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#A9BCE8]">
           <p>
             © {year} {BRAND.name}. All rights reserved. {BRAND.tagline}.
           </p>

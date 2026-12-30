@@ -35,7 +35,7 @@ export function AndroidTvLockerPage() {
 
       {/* 2. Key Capabilities & Specifications (SmartKeyLocker #EDF3FF Ice Blue Band) */}
       <section className="py-16 sm:py-20 bg-[#EDF3FF] text-[#04103A] border-b border-[#C5D5F5]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10">
+        <div className="w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10">
           <div className="lg:col-span-7 space-y-4">
             <span className="inline-flex px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-[#DCEAFF] text-[#0B57E3]">
               Smart TV EMI Protection
@@ -96,7 +96,7 @@ export function AndroidTvLockerPage() {
 
       {/* 3. Smart TV FAQs */}
       <section className="py-16 sm:py-20 bg-[#04103A] text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+        <div className="w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
           <div className="lg:col-span-5 lg:sticky lg:top-24">
             <h2 className="font-heading font-extrabold text-3xl sm:text-5xl text-white leading-tight">
               Questions about Android TV Locker

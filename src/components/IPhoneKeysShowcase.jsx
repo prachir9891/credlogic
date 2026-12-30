@@ -81,7 +81,7 @@ export function IPhoneKeysShowcase({ embedded = false, headingAs = 'h2' }) {
       className="text-white py-14 sm:py-20 relative overflow-hidden"
       style={{ background: 'linear-gradient(160deg, #0D5BE8, #0A3FBC 60%, #0A2F98)' }}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+      <div className="w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
         {/* Left Column: Realistic iPhone Screen Mockup */}
         <div className="lg:col-span-5 flex justify-center">
           <div className="relative w-full max-w-[272px] aspect-[1/2.04] rounded-[38px] p-[9px] bg-gradient-to-b from-[#E9F1FF] via-[#8EA8DF] to-[#4663A8] shadow-[0_34px_58px_-22px_rgba(3,13,46,0.75)]">

@@ -15,7 +15,7 @@ export function ServiceDetailPage() {
   return (
     <>
       <section className="hero-gradient text-white py-14 sm:py-20">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+        <div className="w-full px-4 sm:px-6 lg:px-8 space-y-6">
           <Link
             to="/#services"
             className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#FF9E00] hover:underline"
@@ -58,7 +58,7 @@ export function ServiceDetailPage() {
       </section>
 
       <section className="py-16 sm:py-20 bg-white">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div className="w-full px-4 sm:px-6 lg:px-8 space-y-10">
           <div>
             <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-[#0A0F1C] mb-6">
               What Is Included

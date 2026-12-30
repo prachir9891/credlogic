@@ -41,7 +41,7 @@ function VisualProductRow({ item, index }) {
 
   return (
     <div id={item.id} className={`${isEven ? 'bg-white' : 'bg-[#F8FAFC]'} py-14 sm:py-20 scroll-mt-20`}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="w-full px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Short, Scannable Copy */}
           <div className={`lg:col-span-5 space-y-5 ${isEven ? 'lg:order-1' : 'lg:order-2'}`}>

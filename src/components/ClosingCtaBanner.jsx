@@ -20,7 +20,7 @@ export function ClosingCtaBanner() {
         />
       </svg>
 
-      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+      <div className="relative z-10 w-full px-4 sm:px-6 lg:px-8 text-center space-y-6">
         <h2 className="font-heading font-extrabold text-3xl sm:text-5xl text-white leading-tight">
           See CredLogic in action, live.
         </h2>

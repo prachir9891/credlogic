@@ -107,7 +107,7 @@ export function GoogleDlcKeysPage() {
             'radial-gradient(60% 80% at 78% 50%, #1048C4 0%, rgba(12, 50, 150, 0.55) 45%, transparent 78%), #04103A',
         }}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div className="w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div className="lg:col-span-6 space-y-6">
             <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-white/10 text-[#FFB02E] border border-white/15">
               <KeyRound className="w-3.5 h-3.5" />
@@ -181,7 +181,7 @@ export function GoogleDlcKeysPage() {
 
       {/* 2. Interactive Easy-to-Understand Visual Walkthrough ("How Google DLC Works") */}
       <section className="py-16 sm:py-24 bg-[#DCEAFF] text-[#04103A] border-b border-[#B9CFF5]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        <div className="w-full px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="max-w-2xl">
             <span className="inline-flex px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-white text-[#0B57E3] border border-[#B9CFF5]">
               Step-by-Step Visual Flow
@@ -289,7 +289,7 @@ export function GoogleDlcKeysPage() {
 
       {/* 3. Visual Architecture Benefits + Specifications (#EDF3FF Ice Blue Band) */}
       <section className="py-16 sm:py-20 bg-[#EDF3FF] text-[#04103A] border-b border-[#C5D5F5]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+        <div className="w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
           <div className="lg:col-span-7 grid sm:grid-cols-2 gap-6">
             {DLC_VISUAL_CARDS.map((card) => {
               const CardVisual = card.Visual;
@@ -348,7 +348,7 @@ export function GoogleDlcKeysPage() {
 
       {/* 4. Deep Navy FAQs */}
       <section className="py-16 sm:py-20 bg-[#04103A] text-white border-b border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+        <div className="w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
           <div className="lg:col-span-5 lg:sticky lg:top-24 space-y-4">
             <h2 className="font-heading font-extrabold text-3xl sm:text-5xl text-white leading-tight">
               Questions about Google DLC Keys

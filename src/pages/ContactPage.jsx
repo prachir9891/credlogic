@@ -22,7 +22,7 @@ export function ContactPage() {
   return (
     <>
       <section className="hero-gradient text-white py-14 sm:py-20">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+        <div className="w-full px-4 sm:px-6 lg:px-8 space-y-4">
           <span className="inline-flex px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-white/10 text-[#FF9E00] border border-white/15">
             Get in Touch
           </span>
@@ -36,7 +36,7 @@ export function ContactPage() {
       </section>
 
       <section className="py-14 sm:py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-start">
+        <div className="w-full px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-start">
           {/* Contact Info */}
           <div className="lg:col-span-4 space-y-5">
             <div className="rounded-3xl bg-[#F8FAFC] border border-slate-200 p-6 space-y-5">
